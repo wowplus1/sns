@@ -1,5 +1,573 @@
 [
   {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_cjcjmom_3505329",
+    "author": "청주맘스캠프 (충북맘,청주맘카페,세종맘,청주육아,프리마켓) 멤버",
+    "content": "[남아 초,4 제주도 가볼만한곳 추천부탁드려요] 2박3일가요 뭘하면서 놀아야할까요~",
+    "url": "https://cafe.naver.com/cjcjmom/3505329",
+    "created_at": "2026-12-02 07:53:17"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_hallasanguesthouse_44932",
+    "author": "제주도 이야기 - 제주생활/제주여행/제주정보/제주맛집 소통공간 멤버",
+    "content": "[유산균이랑 우루사 요] 아침에 유산균을 챙겨 먹고 아침 식사 후에 우루사를 먹으려고 하는데요 유산균 균주에 우루사 성분이 영향을 주거나 하지는 않겠죠? 시간 차이를 두고 먹으면 전혀 문제없는지 궁금합니다",
+    "url": "https://cafe.naver.com/hallasanguesthouse/44932",
+    "created_at": "2026-12-02 07:53:17"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_idiolle_1893988",
+    "author": "제사모-제주도 대표카페 한달살기 숙소 제주여행 체험단 부동산 멤버",
+    "content": "[아침드세요] 모닝 치얼스~ 오늘도 안 추워요. 6신데 일찍 출근하신분들 많나봐요. 빈자리가 있다니.. 엘베~ 기다리다 항공샷 6시에 문여는 주유소 오픈런~ 주유소 갔다 들어오면서 음쓰까지 버리고 올라왔어요. 오늘 조식은~ 티백은 없고...",
+    "url": "https://cafe.naver.com/idiolle/1893988",
+    "created_at": "2026-12-02 07:53:17"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_marverlove_378926",
+    "author": "마마웨딩♡달콤한결혼(일상.결혼준비.부부살림.여행.뷰티) 멤버",
+    "content": "[위자료 한 푼 못 받은 채림…전 남편은 새 여친과 中예능 나온다] 정말 대단 하네요 가오쯔치와 이혼 당시 채림은 재산 분할 소송을 포기하고 아들의 양육권을 가지고 오는 것을 택했다. 위자료를 받지 않은 채 합의 이혼한 채림은 아들과 제주도에 정착해 화장품 브랜드를 운영 중이다.",
+    "url": "https://cafe.naver.com/marverlove/378926",
+    "created_at": "2026-12-02 07:53:17"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_seogwipoguesthouse2_680138",
+    "author": "✅️제한라 제주도 한달살기 제주 보름살이 숙소 비용 탁송 여행 멤버",
+    "content": "[등업부탁드립니다.] 일주일살기 제주도펜션 제주펜션 제주도 한달살이 독채 아기와 제주도 여행 제주 부동산 제주 한달살이... 제주도1주일살기 #아기랑제주여행펜션 #제주도일주일살기 #제주일주살기 #제주2주일살기 #제주여행",
+    "url": "https://cafe.naver.com/seogwipoguesthouse2/680138",
+    "created_at": "2026-12-02 07:53:17"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_seogwipoguesthouse2_680137",
+    "author": "✅️제한라 제주도 한달살기 제주 보름살이 숙소 비용 탁송 여행 멤버",
+    "content": "[안녕하세요] 내년 초에 한달살기 계획이라 많은 정보 얻어서 다냐오겠습니다.",
+    "url": "https://cafe.naver.com/seogwipoguesthouse2/680137",
+    "created_at": "2026-12-02 07:53:17"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_idiolle_1893987",
+    "author": "제사모-제주도 대표카페 한달살기 숙소 제주여행 체험단 부동산 멤버",
+    "content": "[오늘도 소중한 하루] 좋은아침 모닝입니다 오늘도 춥지 않아요 가벼운 마음으로 또 하루 열어봅니다 오늘도 자신만의 방식으로 소중한 하루 보내셔요 화이팅 입니다",
+    "url": "https://cafe.naver.com/idiolle/1893987",
+    "created_at": "2026-12-02 07:53:17"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_jejutip_2685195",
+    "author": "[느영나영] 제주도여행 대표카페 제주맛집 렌터카 숙소 여행지도 멤버",
+    "content": "[바람 없고 구름 많고] 어쩐지 어둡더라.. 구름이 저리 가득이라니~ 6시 44분 배도 가득 7시 20분 포근~ 하구먼",
+    "url": "https://cafe.naver.com/jejutip/2685195",
+    "created_at": "2026-12-02 07:53:17"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_jalsaracafe_600",
+    "author": "잘살아카페 멤버",
+    "content": "[12월 2일 오늘의 소식 - 아침 영하 2도에 낮 20도, 밤부터 수도권에 비가 옵니....] 뉴스N제주 12월 1일입니다. · 전주시는 1만 3,800여명이고 12월 8일부터 신청받습니다. · 가평군은... 뉴스N제주가 12월 1일 오후 10시 27분에, 전주시 1만 3,800여명과 12월 8일 신청 시작은 연합뉴스가 12월 1일 오후 6시에...",
+    "url": "https://cafe.naver.com/jalsaracafe/600",
+    "created_at": "2026-12-02 07:53:17"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_idiolle_1893986",
+    "author": "제사모-제주도 대표카페 한달살기 숙소 제주여행 체험단 부동산 멤버",
+    "content": "[안녕하세요] 오늘도 좋은 하루입니다.",
+    "url": "https://cafe.naver.com/idiolle/1893986",
+    "created_at": "2026-12-02 07:53:17"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_jejutip_2685194",
+    "author": "[느영나영] 제주도여행 대표카페 제주맛집 렌터카 숙소 여행지도 멤버",
+    "content": "[제주항공 좌석지정 출발 24시간 전부터 인가요?] 출발 땃 24시간 전부터 앱 모바일체크인 하면서 좌석지정 같이 하는거 맞나요?",
+    "url": "https://cafe.naver.com/jejutip/2685194",
+    "created_at": "2026-12-02 07:53:17"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_myguesthouse_1038037",
+    "author": "제주도 게스트하우스 여행자모임 - 니잘못이아니야 멤버",
+    "content": "[가입했습니다] 가입했습니다",
+    "url": "https://cafe.naver.com/myguesthouse/1038037",
+    "created_at": "2026-12-02 07:53:17"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_imsanbu_80658850",
+    "author": "맘스홀릭 베이비 (370만 엄마들의 임신, 육아 지식in 카페) 멤버",
+    "content": "[그리운 제주도!!] 올 여름 태교여행으로 제주도를 다녀왔는데요ㅎㅎ 워낙 제주도를 좋아해서 정말 행복한 시간이었던 것 같아요! 늘 예쁜 제주도 사진은 협재-천제연폭포-표선-우도-성산일출봉-코난비치 입니다☺️",
+    "url": "https://cafe.naver.com/imsanbu/80658850",
+    "created_at": "2026-12-02 07:53:17"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_guitar708050_11186",
+    "author": "통기타70 멤버",
+    "content": "[\"유럽에서 유명한 탄산온천이 한국에도 있었네요\"] 제주의 겨울 여행 코스 가운데서도 만족도가 유독 높은 곳을 꼽으라면, 웅장한 기암괴석 산방산을 눈앞에... 7,000원 (제주도민 대인 10,000원 · 신분증 지참) / 야외 노천탕 추가 5,000원 / 찜질방 추가 2,000원 복장 및 할인 팁...",
+    "url": "https://cafe.naver.com/guitar708050/11186",
+    "created_at": "2026-12-02 07:53:17"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_jejuolletakson_3150",
+    "author": "제주올레전국탁송&대흥 멤버",
+    "content": "[목포용당부두 제이엘오션] 제주이사#제주도한달살기#제주여행#제주도여행#서귀포여행#제주도렌트카#제주렌트카#제주도키오스크#제주도광고문의 주식회사이문#주식회사이문#제주키오스크제작문의#제주도광고문의#제주광고#제주탁송대행...",
+    "url": "https://cafe.naver.com/jejuolletakson/3150",
+    "created_at": "2026-12-02 07:53:17"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_wphonew_627240",
+    "author": "겟잇뷰티♡스타일 화장품메이크업/스트릿패션/유행코디/다이어트 멤버",
+    "content": "[한국패키지여행 2박3일패키지여행 고민이라면 이것부터 보세요] 출발은 제주항공 직항으로 안내돼 있었고, 식사는 모두 여섯 회 포함이었어요. 여행자보험과 인솔자 동행도 포함 항목이라 가족끼리 준비할 내용을 추릴 때 함께 볼 수 있었어요. 3박 4일 가족 여행을 고를 때 여행 기간이...",
+    "url": "https://cafe.naver.com/wphonew/627240",
+    "created_at": "2026-12-02 07:53:09"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_jejuhee_93831",
+    "author": "제주여행 신상 가족펜션,커플숙소,한달살기 함덕해변,평대리해변 멤버",
+    "content": "[2026 김만덕 아카데미 현장 탐방 모집] 2026 김만덕 아카데미 현장 탐방 모집",
+    "url": "https://cafe.naver.com/jejuhee/93831",
+    "created_at": "2026-12-02 07:53:09"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_cafebeautyup_182516",
+    "author": "강남맘 모여라 (강남맘 강남엄마 모임) 멤버",
+    "content": "[홍콩여행패키지 마카오데이투어 비교하다가 고른 이유] 홍콩여행패키지 비교에서 저는 일정 안에 마카오도 들어가는지를 먼저 봤어요. 기간 숙박을 포함해 나흘 일정으로 잡을 수 있는지 봤어요 나라 마카오와 홍콩을 한 번에 둘러볼지 정했어요 출발 직항 제주항공 일정인지...",
+    "url": "https://cafe.naver.com/cafebeautyup/182516",
+    "created_at": "2026-12-02 07:53:09"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_hyjnavercom_278883",
+    "author": "[멘또] 제주도 한달살기 숙소 비용 제주 보름살기 한달살이 카페 멤버",
+    "content": "[성산에서 출석해요] 수요일 아침입니다 오늘도 모든님들 화이팅하시고 즐겁고 기쁜일로 웃음이 만개하는 멋진 하루보내세요 ~♡",
+    "url": "https://cafe.naver.com/hyjnavercom/278883",
+    "created_at": "2026-12-02 07:53:09"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_idiolle_1893992",
+    "author": "제사모-제주도 대표카페 한달살기 숙소 제주여행 체험단 부동산 멤버",
+    "content": "[제주에서 아침을] 아침을 이리 여유롭게? 딩구는 나뭇잎 주워 넌 누구니? 물어보며 예덕이야? 이나무야? 궁금해 하는 아침^^ 이런 소소한 행복을 만들어가는 과정이 삶이겠죠? 그 삶을 오늘도 이 제주에서 시작합니다~ 모두 행복한 하루 되세요",
+    "url": "https://cafe.naver.com/idiolle/1893992",
+    "created_at": "2026-12-02 07:53:09"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_jejusch_159742",
+    "author": "제주출발해외여행 제주도여행 국내 부산대구청주 [세계의제주] 멤버",
+    "content": "[중국 무비자 입국 2년 연장!한국인, 2028년 말까지 30일 무비자] htm #중국무비자 #중국비자 #중국여행 #중국자유여행 #중국패키지여행 #중국여행정보 #중국입국 #중국여행준비 #중국비자면제 #상하이여행 #베이징여행 #칭다오여행 #장가계여행 #제주출발해외여행...",
+    "url": "https://cafe.naver.com/jejusch/159742",
+    "created_at": "2026-12-02 07:53:09"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_jejusch_159741",
+    "author": "제주출발해외여행 제주도여행 국내 부산대구청주 [세계의제주] 멤버",
+    "content": "[출석합니다] 좋은하루되세요",
+    "url": "https://cafe.naver.com/jejusch/159741",
+    "created_at": "2026-12-02 07:53:09"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_idiolle_1893991",
+    "author": "제사모-제주도 대표카페 한달살기 숙소 제주여행 체험단 부동산 멤버",
+    "content": "[크리스마스 분위기] 같은 공간의 인테리어가 따뜻해졌어요^^ 좋은 하루 보내세요",
+    "url": "https://cafe.naver.com/idiolle/1893991",
+    "created_at": "2026-12-02 07:53:09"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_bluegraydnbk8_162743",
+    "author": "코리아클라쓰 멤버",
+    "content": "[유성 온천 크리스마스 축제] 대전으로 가보셔요 행복한시간보내셔요",
+    "url": "https://cafe.naver.com/bluegraydnbk8/162743",
+    "created_at": "2026-12-02 07:53:09"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_jejutip_2685196",
+    "author": "[느영나영] 제주도여행 대표카페 제주맛집 렌터카 숙소 여행지도 멤버",
+    "content": "[좋은수요일] 느영나영 네이버 제주도 대표카페에서 행복한 하루 보내세요 !! < 다른 회원님들께 인사하기 > ☞ 오늘 하루 느영나영 회원님들 모두 활기찬 수요일 하루 보내세요___________ !! < 말머리를 선택해 주세요. 미션 내용이 들어...",
+    "url": "https://cafe.naver.com/jejutip/2685196",
+    "created_at": "2026-12-02 07:53:09"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_jejusch_159740",
+    "author": "제주출발해외여행 제주도여행 국내 부산대구청주 [세계의제주] 멤버",
+    "content": "[제주에 AI 데이터센터 들어설까?] 제주에 AI 데이터센터 들어설까? 도민 토론회 오늘 개최 제주도가 AI 데이터센터 조성 방향을... 오늘(12월 2일) 오후 1시 30분 제주웰컴센터 웰컴홀에서 ‘제주 AI 데이터센터 조성 도민 토론회’가...",
+    "url": "https://cafe.naver.com/jejusch/159740",
+    "created_at": "2026-12-02 07:53:09"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_idiolle_1893990",
+    "author": "제사모-제주도 대표카페 한달살기 숙소 제주여행 체험단 부동산 멤버",
+    "content": "[교래 사거리 여누카페]",
+    "url": "https://cafe.naver.com/idiolle/1893990",
+    "created_at": "2026-12-02 07:53:09"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_jejusch_159739",
+    "author": "제주출발해외여행 제주도여행 국내 부산대구청주 [세계의제주] 멤버",
+    "content": "[제주 제2공항 도민 의견수렴] 제주 제2공항 도민 의견수렴, 어떤 방식으로 진행될까? 제주 제2공항 갈등조정협의회가 도민... ※ 2026년 12월 1일 보도 기준 출처 연합뉴스: https://www.yna.co.kr/view/AKR20261201105500056 제주도민일보: https://www....",
+    "url": "https://cafe.naver.com/jejusch/159739",
+    "created_at": "2026-12-02 07:53:09"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_drawhangil_26828",
+    "author": "스포츠한길 공식카페 - 토토 프로토 스포츠분석고배당 토프세이 멤버",
+    "content": "[[스포츠한길] 26년12월2일 비엣텔FCvs페르십반둥 결장자 라인업 정보 라이브....] 비엣텔FC 포지션 [ 테꽁비엣 ] 나이 Value 골 도움 결장 GK 응유엔 반비엣 24 3.6 억 - - GK 로렌스 카루소 22 - - GK 피 민 롱 31 0.8 억 - - GK 팜 황안 22 - - DF T.비엣 훙 29 4.8 억 - 2 DF 판 투안 타이 25 4.4 억 - 2 DF 카일 콜로나...",
+    "url": "https://cafe.naver.com/drawhangil/26828",
+    "created_at": "2026-12-02 07:53:09"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_bluegraydnbk8_162740",
+    "author": "코리아클라쓰 멤버",
+    "content": "[소중한 당신과 함께하는 세상]",
+    "url": "https://cafe.naver.com/bluegraydnbk8/162740",
+    "created_at": "2026-12-02 07:53:09"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_jejuolletakson_3151",
+    "author": "제주올레전국탁송&대흥 멤버",
+    "content": "[본수원갈비] 제주도한달살기#제주여행#제주도여행#서귀포여행#제주도렌트카#제주렌트카#제주도키오스크#제주도광고문의 주식회사이문#주식회사이문#제주키오스크제작문의#제주도광고문의#제주광고#제주탁송대행...",
+    "url": "https://cafe.naver.com/jejuolletakson/3151",
+    "created_at": "2026-12-02 07:53:09"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_enthusiasmlee_10300",
+    "author": "★차트마스터의 주식 이야기★ 멤버",
+    "content": "[(12/2) 미국증시 마감 & 특징주 → 국장 관련주 — 美 반도체 13종목 상승·양....] 1. 밤사이 미국 시장 한눈에 보기 AI·반도체주 강세가 이어지며 3대 지수가 3거래일 연속 올랐습니다. 미 정부가 엔비디아 지분 취득을 검토한다는 보도가 반도체 투자심리를 끌어올렸습니다. 다우는...",
+    "url": "https://cafe.naver.com/enthusiasmlee/10300",
+    "created_at": "2026-12-02 07:53:09"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_bluegraydnbk8_162738",
+    "author": "코리아클라쓰 멤버",
+    "content": "[새벽 달리기] 어둠이 걷히기전 가로등 조명아래로 달려보면 밝은 낮과는 다른 느낌을 느낄수 있죠. 새벽을 달리면 피로함은 더하지만 정체가 없으니 새벽 이동을 선택하게 됩니다.",
+    "url": "https://cafe.naver.com/bluegraydnbk8/162738",
+    "created_at": "2026-12-02 07:53:09"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_jejusch_159738",
+    "author": "제주출발해외여행 제주도여행 국내 부산대구청주 [세계의제주] 멤버",
+    "content": "[12월 제주날씨가 24.4도?성산, 12월 역대 최고기온 기록] 12월 제주가 24.4도? 성산, 12월 역대 최고기온 기록 12월의 첫날, 제주 성산 낮 기온이 24.4도까지 올랐습니다. 제주지방기상청에 따르면 성산의 12월 일최고기온으로는 기상관측을 시작한 1971년...",
+    "url": "https://cafe.naver.com/jejusch/159738",
+    "created_at": "2026-12-02 07:53:09"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_loyaltylife_373667",
+    "author": "[뉴스사사] 뉴스사사 스마트 컨슈머들의 호텔/항공 여행이야기 멤버",
+    "content": "[[G클럽] [12/2 07시] 기준 땡처리 항공권 현황 [20만원↓ 1개, 대박 1, 중박 7]] 12/16~12/20 제주항공 직항 | 잔여 4석 | 우리 30일 매물 324개 중... 12/26~12/30 제주항공 직항 | 우리 30일 매물 241개 중 하위 0... 12/19~12/23 제주항공 직항 | 우리 30일 매물 407개 중 하위 9% · 중앙값 583...",
+    "url": "https://cafe.naver.com/loyaltylife/373667",
+    "created_at": "2026-12-02 07:53:09"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_wphonew_626999",
+    "author": "겟잇뷰티♡스타일 화장품메이크업/스트릿패션/유행코디/다이어트 멤버",
+    "content": "[오사카패키지여행 교토오사카여행 비교하다가 나라 고른 이유] 김포에서 출발하는 직항 일정이고 제주항공을 이용하며, 인솔자가 동행해요. 식사 여섯 회와 여행자보험도 포함돼 있어 여행 준비의 기준을 잡기 수월해 보여요. 한곳에서 느긋하게 머무는 여행을 우선한다면 여러 도시를...",
+    "url": "https://cafe.naver.com/wphonew/626999",
+    "created_at": "2026-12-02 07:53:09"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_wphonew_626988",
+    "author": "겟잇뷰티♡스타일 화장품메이크업/스트릿패션/유행코디/다이어트 멤버",
+    "content": "[대만패키지여행 대만1일투어 알아보는 중이라면 단수이 어떨까요] 방문지가 여러 곳이라 자유여행에서 이동 순서를 직접 짜는 대신 가이드 동행을 포함한 구성을 고르는 기준도 분명해요. 출발일은 12월 8일이고, 직항편은 제주항공으로 안내돼 있어요. 연차를 길게 내기보다 정해진 기간...",
+    "url": "https://cafe.naver.com/wphonew/626988",
+    "created_at": "2026-12-02 07:53:09"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_warcraftgamemap_3548931",
+    "author": "다낭 고스트 - 베트남 다낭자유여행 ,다낭여행,맛집,호텔리조트 멤버",
+    "content": "[다낭&대한민국 데일리 브리핑] 일교차는 15도 안팎, 충북·경북 일부는 20도 안팎 ▶ 비: 제주 산지·중산간은 낮부터, 수도권(인천... 7/18 제주 | 제주 12/21 서울·인천 낮 최고는 매체마다 14도·15도로 달라 범위로 적었습니다(기상청 1일 17시...",
+    "url": "https://cafe.naver.com/warcraftgamemap/3548931",
+    "created_at": "2026-12-02 07:53:09"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_jejudoonemonth_19478",
+    "author": "제주도 한달살기 여행카페 - 숙소·렌트카·정보공유 멤버",
+    "content": "[좋은 아침입니다!] 12월 2일 수요일, 새로운 하루가 시작되었습니다. 12월의 달력도 하루씩 채워지고 있네요. 남은 한 해를 아쉬움보다는 기분 좋은 일들로 채워갈 수 있으면 좋겠습니다. 오늘은 작은 일에도 감사하고, 반가운 사람들과...",
+    "url": "https://cafe.naver.com/jejudoonemonth/19478",
+    "created_at": "2026-12-02 07:53:09"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_bluegraydnbk8_162736",
+    "author": "코리아클라쓰 멤버",
+    "content": "[서울 2026 통일미래준비사업 통일공감 창작노래 공모전] 2026 통일미래준비사업 통일공감 창작노래 공모전 공모주제 - 통일을 주제로 한 창작곡 기간 및 일정 - 2026년 11월 5일(목) ~ 12월 15일(화) 참가 부문 - 청소년 / 청년·일반 / 전문가 곡 길이 - 2분 이상 참가 방법...",
+    "url": "https://cafe.naver.com/bluegraydnbk8/162736",
+    "created_at": "2026-12-02 07:53:09"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_bifbestshop_9587",
+    "author": "씨에르디자인가구 공식 후기 커뮤니티 천안가구백화점 멤버",
+    "content": "[[울산가구단지 씨에르가구] 울산 울주군 범서음 척과리 전원주택 하바나 크....] 울산가구쇼에서 구입하신 울주군 범서읍 척과리 전원주택 고객님댁 크레스트 벨르가죽 아카시아 컬러로 맞춤제작 해드렸습니다. 씨에르 천안가구백화점 찾아오시는길 충남 천안시 동남구 목천읍 응원3길 5-1...",
+    "url": "https://cafe.naver.com/bifbestshop/9587",
+    "created_at": "2026-12-02 07:53:01"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_zilm_254",
+    "author": "지름 - 소비 자랑 커뮤니티 (핫딜,쇼핑,특가,세일,중고나라) 멤버",
+    "content": "[디즈니 스타라이트 빌리지 성수 팝업 오픈!ㆍ디즈니 팝업 2026년 12월 8일~2027....] 서울가볼만한곳 #서울겨울데이트 #서울데이트코스 #성수놀거리 #성수핫플 #성수동가볼만한곳 #에스팩토리 #성수에스팩토리 #크리스마스팝업 #겨울팝업 #겨울데이트 #연말데이트 #디즈니코리아 #12월팝업...",
+    "url": "https://cafe.naver.com/zilm/254",
+    "created_at": "2026-12-02 07:53:01"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_beautycool_517156",
+    "author": "❤지앤지❤지방흡입&지방추출주사로 다이어트 한방에 끝내기 멤버",
+    "content": "[서울 강서구 방화동포장이사업체 이삿짐센터 가성비를 찾으신다면] 이삿짐센터 믿을만한곳 비교 Click! 서울 강서구 방화동포장이사 싼곳 알아보다 바로 연락하기 망설여진다면 전화 전에 아래 네 가지를 떠올려보세요. - 사다리차를 세울 자리가 있는지 - 첫 희망일이 안 되면 대안이 있는지...",
+    "url": "https://cafe.naver.com/beautycool/517156",
+    "created_at": "2026-12-02 07:53:01"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_smilebanklab_892",
+    "author": "스마일뱅크대출연구소 멤버",
+    "content": "[지역신용보증재단 보증 이용법 — 소상공인 보증 한도·보증료·신청 절차 ....] 강원·경남·경북·광주·대구·대전·세종·부산·울산·인천·전남·전북·제주·충남·충북 15개 재단이 참여합니다. 개인사업자는 본인 휴대폰 인증과 공동·금융인증서가 필요하고, 법인은 대표자와 법인 인증서가 모두...",
+    "url": "https://cafe.naver.com/smilebanklab/892",
+    "created_at": "2026-12-02 07:53:01"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_cafebeautyup_182542",
+    "author": "강남맘 모여라 (강남맘 강남엄마 모임) 멤버",
+    "content": "[일산 폐차장 타이어가 굳은 차량도 그대로 끌어낼 수 있을까요?] 견인 전에 미리 살펴볼 만한 부분은 무엇일까요? - 타이어가 주저앉거나 찢어진 곳은 없을까요? - 차량이 주차된 공간에 견인차가 들어갈 수 있을까요? 이런 상태를 사진으로 남겨 전달하면 필요한 장비를 판단하는 데...",
+    "url": "https://cafe.naver.com/cafebeautyup/182542",
+    "created_at": "2026-12-02 07:53:01"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_miseonnama66_33506",
+    "author": "한국 휴 미선나무정원 멤버",
+    "content": "[내 손안에 서울 / 26. 12. 2.] 52일간의 설렘, 서울윈터페스티벌 매번 가던 곳 말고! 올겨울 가볼 만한 이색 전시 추천 퇴직 후 다들 뭐 하고 살까? 중장년 경력전환 우수사례 발표 지하 대신 지상으로, 대각선으로 한 번에! 서울역·청계천 횡단보도...",
+    "url": "https://cafe.naver.com/miseonnama66/33506",
+    "created_at": "2026-12-02 07:53:01"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_danjeonglee_3984",
+    "author": "여렌버핏 투 연구소 멤버",
+    "content": "[2026년 12월 2일 (수) 개장 맥 짚기 제33호] 밤사이 뉴욕은 서울의 싹을 키울 만한 숫자를 보냈습니다. 반도체지수 4.71%, 엔비디아 CFO의 \"계획... 기사와 연결되는 기업 HBM·메모리: SK하이닉스, 삼성전자 — 엔비디아에 메모리를 장기 공급 함께 볼 업종...",
+    "url": "https://cafe.naver.com/danjeonglee/3984",
+    "created_at": "2026-12-02 07:53:01"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_wphonew_627202",
+    "author": "겟잇뷰티♡스타일 화장품메이크업/스트릿패션/유행코디/다이어트 멤버",
+    "content": "[후쿠오카패키지여행 벳부패키지여행 비교하다가 규슈 고른 이유] 반대로 한곳에서 오래 머무는 여행을 우선한다면 여러 도시를 잇는 구성이 자기 계획과 맞는지 생각해 볼... 싶은 사람이라면, 3박 4일 일정과 포함 내역을 기준으로 고를 만한 규슈 여행이에요. 규슈 지금 가격 확인하기 &",
+    "url": "https://cafe.naver.com/wphonew/627202",
+    "created_at": "2026-12-02 07:53:01"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_intojosun_81836",
+    "author": "우리는 현장 사람들!_공수/시급 캘린더,육상, 조선소 정보공유 멤버",
+    "content": "[부산출발오사카패키지 비교하다가 한번에 꽉찬일정 고른 이유] 3박 4일에 맞는 선택 3박 4일은 긴 휴가를 내기보다 짧은 일정으로 일본을 둘러보고 싶은 경우에 살펴볼 만한 기간이에요. 한 나라 안에서 여섯 도시를 방문하는 구성이어서, 여러 지역을 함께 보고 싶은 사람에게 선택...",
+    "url": "https://cafe.naver.com/intojosun/81836",
+    "created_at": "2026-12-02 07:53:01"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_thekoreareefclub_50818",
+    "author": "한국 리프 클럽 멤버",
+    "content": "[엘니도 여행 다녀온 후기] 비용은 호텔 비행기 모두 포함해서 1인당 160만원 정도 들었습니다 ✔️ 비행기 ✈️ 국제선 제주항공이용 왕복 50만원 필리핀은 국내선 세부퍼시픽 이용 30만원 ✔️ 호텔 엘리도 라임호텔 1박23 만원 ÷2= ₩115...",
+    "url": "https://cafe.naver.com/thekoreareefclub/50818",
+    "created_at": "2026-12-02 07:53:01"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_do2ya_126703",
+    "author": "위례에서 공부하기 - 위례 No.1 교육정보 커뮤니티 , 위례맘카페 멤버",
+    "content": "[심장이 두근두근한 퐁피두센터 한화, 샤갈전!!!!!! 이거에요!! (긴 글 주의)] 사람 키만한 크기의 그림들로 가득 찼던. 미술이나 화가 잘 모르던 시기였는데 하늘에 동동^^ 떠다니는... 텍스트 설명 볼 틈도 없고요. 전 완전 비추합니다. 개막전 퐁피두 전시처럼 그냥 무료 QR로 원하는거 찾아 듣는게...",
+    "url": "https://cafe.naver.com/do2ya/126703",
+    "created_at": "2026-12-02 07:53:01"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_zbxl1122_33702",
+    "author": "비교의기술 - 생활정보,가격비교,정보공유,솔직후기, 할인정보 멤버",
+    "content": "[용산구 갈월동 변기막힘 싱크대 물 역류 고압세척 소변기 악취 냄새 올라오....] 되묻는 곳이 상황을 보고 오는 곳 무엇을 흘려보냈는지, 물이 어디까지 찼는지 되묻는 곳은 준비를 하고 오는 곳이에요. 증상을 듣자마자 다 된다고만 하는 답은 오히려 조심하세요. 왜 반복되는지 쉽게 풀어 주는지...",
+    "url": "https://cafe.naver.com/zbxl1122/33702",
+    "created_at": "2026-12-02 07:53:01"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_selfwash1_208869",
+    "author": "세차장 운영의 모든 것 ! 멤버",
+    "content": "[『나만의 잠시 쉬어가기』 챕터1 (2026년 12월 2일 수요일)] 낮에는 제주 산지·중산간에서 비가 시작되고, 밤에는 수도권과 강원 북부 내륙·산지, 충남 북부 서해안... 당장 환율을 특정 방향으로 움직이는 조치는 아니지만 금융시장 불안 때 활용할 수 있는 양국 간 안전망을...",
+    "url": "https://cafe.naver.com/selfwash1/208869",
+    "created_at": "2026-12-02 07:53:01"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_zzop_4368567",
+    "author": "나트랑 도깨비 - 베트남 나트랑 자유여행,무이네,달랏,맛집,호텔 멤버",
+    "content": "[동탄호수공원의 여름] 지난 9월 동탄호수공원에 다녀왔던 사진입니다ㅎ 화려한 음악 분수쇼가 시작되니 정말 멋있었어요ㅎ 잔디밭에 돗자리를 펴고 가족, 연인들과 함께 여유를 즐기는 사람들이 정말 많았습니다. 할머니 할아버지와 함께하는...",
+    "url": "https://cafe.naver.com/zzop/4368567",
+    "created_at": "2026-12-02 07:53:01"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_nakmin733212_13787",
+    "author": "장달수의 한국학카페 멤버",
+    "content": "[경제유편 12 상 《經濟類編 卷十二》 (政治類六: 總攬 · 失權)1. 總攬 (총괄 -....] 일에는 먼저 쉽고 뒤에 어려운 것이 있고, 시작할 때는 볼 만함이 부족하다가 끝에는 미칠 수 없게 되는 것이... 때 볼 만함이 부족한 것은 사람들이 가볍게 버리니, 가볍게 버리면 반드시 미칠 수 없는 공을 잃게 된다. 무릇...",
+    "url": "https://cafe.naver.com/nakmin733212/13787",
+    "created_at": "2026-12-02 07:53:01"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_yebangwon_113876",
+    "author": "조승우 채소과일식 예방원 멤버",
+    "content": "[12월 2일 수요일] 어제는 수원에서 친구들이 왔다 그래서 맛있는 식사도 하고 원주에서 가볼만한곳 박경리문학관으로 안내하고 해설사님 도움을 받아 그분의 업적을 듣게 되었다 이모습을 영정사진으로 남기셨다고 한다 서재 여기 이...",
+    "url": "https://cafe.naver.com/yebangwon/113876",
+    "created_at": "2026-12-02 07:53:01"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_rfyongin_1175",
+    "author": "Runner’s Forest Yonginㅣ용인소식l개발l생활l문화l건강comm. 멤버",
+    "content": "[용인시산업진흥원·용인상공회의소, 지역산업 활성화 및 관내 기업 성장 지....] 용인가볼만한곳 #용인휴대폰성지 #용인시기흥구 #용인시수지구 #용인시처인구 #반도체 #용인반도체 #용인반도체클러스터 #용인반도체회사 #용인반도체고등학교 #용인반도체고속도로 #용인반도체국가산단...",
+    "url": "https://cafe.naver.com/rfyongin/1175",
+    "created_at": "2026-12-02 07:53:01"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_beautycool_517097",
+    "author": "❤지앤지❤지방흡입&지방추출주사로 다이어트 한방에 끝내기 멤버",
+    "content": "[치앙마이일일투어 알아보는 중이라면 함께하는 치앙라이 어떨까요] 구성으로 볼 수 있어요. 3박 5일, 누구와 갈까 일정은 3박 5일이고 여행지는 태국 한 나라, 치앙마이와... 제주항공 직항으로 안내된 구성까지 고려하면, 항공과 식사, 현지 이동을 따로 맞추기보다 한 묶음으로 살펴보려는...",
+    "url": "https://cafe.naver.com/beautycool/517097",
+    "created_at": "2026-12-02 07:53:01"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_nonsanbaby_724585",
+    "author": "논산맘정보통 멤버",
+    "content": "[크리스마스 18장특수카드선물] 선물도 받고~ 실력도 쌓고~ 이 정도면 우리맘들도 환영할 만한 이벤트 아닐까요? ㅎㅎ . 오늘 주산암산 수업는날인데^^ 12월 크리스마스 실력향상 이벤트부작용?? 인거 같기도 하고 아닌것 같기도하고 . 아이체스는 이런점이...",
+    "url": "https://cafe.naver.com/nonsanbaby/724585",
+    "created_at": "2026-12-02 07:53:01"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_inspirationpoint_9508",
+    "author": "거제 호텔상상 - 거제도,호텔,펜션,여행,맛집,관광,외도,추천 멤버",
+    "content": "[필리핀 팔라완 엘니도 여행 후기] 비용은 호텔 비행기 모두 포함해서 1인당 160만원 정도 들었습니다 ✔️ 비행기 ✈️ 국제선 제주항공이용 왕복 50만원 필리핀은 국내선 세부퍼시픽 이용 30만원 ✔️ 호텔 엘리도 라임호텔 1박23 만원 ÷2= ₩115,000×4...",
+    "url": "https://cafe.naver.com/inspirationpoint/9508",
+    "created_at": "2026-12-02 07:53:01"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_hanjiutopia_619",
+    "author": "한지유토피아 멤버",
+    "content": "[짤막 액션 게임들 추천~] 그다지 추천할 만한 게임성을 가진 게임은 아닌데.. 또 그렇다고 막 나쁘냐고 하면 또 그건 아니었어서.. 정가 주고 살 게임은 절대 아닌데, 80% 이상 세일 받아서 사면 무난무난해요. 가끔 이런...",
+    "url": "https://cafe.naver.com/hanjiutopia/619",
+    "created_at": "2026-12-02 07:53:01"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_beautycool_517053",
+    "author": "❤지앤지❤지방흡입&지방추출주사로 다이어트 한방에 끝내기 멤버",
+    "content": "[삿뽀로패키지여행 북해도가족여행 비교하다가 주류무제한 고른 이유] 직항 항공편은 제주항공으로 안내돼요. 주류무제한이 선택의 중심이어도 모든 가족이 그 구성을 필요로 하지는 않아요. 술을 거의 마시지 않는 식구가 많고 식사 횟수보다 자유로운 식사 선택을 중시한다면, 이 구성보다...",
+    "url": "https://cafe.naver.com/beautycool/517053",
+    "created_at": "2026-12-02 07:53:01"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_strawberra_10491",
+    "author": "치아모 :: 치아 건강정보 모음 멤버",
+    "content": "[거창변호사, 상담 전 어떤 기준으로 볼까요] 상담을 받으면서 비용 설명을 피하거나 질문을 흐린다면 그 자체로도 참고할 만한 신호예요. 금액만 보고... 계약서 원본이나 사진, 통화 녹음처럼 증거가 될 만한 자료는 원본을 그대로 보관하고 복사본을 따로 만들어 두는...",
+    "url": "https://cafe.naver.com/strawberra/10491",
+    "created_at": "2026-12-02 07:53:01"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_wphonew_627123",
+    "author": "겟잇뷰티♡스타일 화장품메이크업/스트릿패션/유행코디/다이어트 멤버",
+    "content": "[캠핑침대 침대구매 고민이라면 P COT 이것부터 보세요] 폭을 가리키는 표기로 볼 수 있어 누울 자리를 고를 때 침대사이즈 기준으로 삼기 좋아요. 다만 폭이... 놓을 곳 집과 캠핑장에서 펼칠 자리를 각각 떠올렸어요 폭 기준 혼자 쓸지 여유 있는 자리를 원할지 정했어요 이동...",
+    "url": "https://cafe.naver.com/wphonew/627123",
+    "created_at": "2026-12-02 07:53:01"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_peopledisc_1380974",
+    "author": "척추질환 환우모임 [국내 최대의 모든 척추 관련 대표 커뮤니티] 멤버",
+    "content": "[전남광주인데 허리디스크 보려면 서울로 가야할까요] 광주 ㅇㄹㄷ 병원에서 10년전에.시술받고 지금 10년이 지나고 다른곳이 또터진상황이라 수도권쪽에서 진료받고 시술하고싶은데 추천해주실만한 대학병원. 있을까요",
+    "url": "https://cafe.naver.com/peopledisc/1380974",
+    "created_at": "2026-12-02 07:53:01"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_wphonew_627118",
+    "author": "겟잇뷰티♡스타일 화장품메이크업/스트릿패션/유행코디/다이어트 멤버",
+    "content": "[북해도패키지여행 고를 때 따져 본 일루미네이션 아오이케 정리] 고려할 만한 길이예요. 다만 이동보다 한 도시에서 오래 머무는 쪽을 우선하고, 여러 관광지 방문을 원하지... 이 상품은 직항 제주항공 이용에 3박 4일 일정이라, 항공과 방문지를 각각 맞추기보다 정해진 구성으로...",
+    "url": "https://cafe.naver.com/wphonew/627118",
+    "created_at": "2026-12-02 07:53:01"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_wphonew_627114",
+    "author": "겟잇뷰티♡스타일 화장품메이크업/스트릿패션/유행코디/다이어트 멤버",
+    "content": "[원주변호사사무실, 상담 전 확인할 것들] 원주변호사사무실을 고르기 전에 먼저 볼 것 가장 먼저 볼 것은 내 문제와 맞는 분야를 얼마나 다뤄... 제가 찾아갔던 곳 중 한 군데는 전화를 받자마자 사건 내용을 간단히 적어 달라고 했고, 필요한 자료 목록을 문자로...",
+    "url": "https://cafe.naver.com/wphonew/627114",
+    "created_at": "2026-12-02 07:53:01"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_wphonew_627113",
+    "author": "겟잇뷰티♡스타일 화장품메이크업/스트릿패션/유행코디/다이어트 멤버",
+    "content": "[남양주 별내포장이사업체 이삿짐센터 가성비 좋은곳] 이삿짐센터 믿을만한곳 비교 Click! 남양주 별내포장이사 견적비교 둘러보는 지금이 상담 직전이라면 연락하기 전 아래 사항을 점검해두세요. - 사다리차가 필요한 구조인지 - 잔금 시간이 몇 시인지 - 옮길 가구 목록을...",
+    "url": "https://cafe.naver.com/wphonew/627113",
+    "created_at": "2026-12-02 07:53:01"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_wphonew_627108",
+    "author": "겟잇뷰티♡스타일 화장품메이크업/스트릿패션/유행코디/다이어트 멤버",
+    "content": "[야외용테이블 월넛테이블 비교하다가 야외테이블세트 고른 이유] 가격을 볼 때는 숫자만 따로 떼기보다 필요한 가구가 어디까지 포함되는지 생각하는 편이에요. 정원이나... 테이블과 등받이 좌석을 함께 챙기려는 사람에게 살펴볼 만한 구성이었어요. 야외테이블세트 지금 가격 확인하기",
+    "url": "https://cafe.naver.com/wphonew/627108",
+    "created_at": "2026-12-02 07:53:01"
+  },
+  {
+    "platform": "Naver Cafe",
+    "post_id": "naver_cafe_veronica001_149985",
+    "author": "경기광주사람들 : 경기도광주 맘카페 맛집 가볼만한곳 플리마켓 멤버",
+    "content": "[출석합니다]",
+    "url": "https://cafe.naver.com/veronica001/149985",
+    "created_at": "2026-12-02 07:53:01"
+  },
+  {
+    "platform": "Threads",
+    "post_id": "threads_DgbAyoDk8WX",
+    "author": "martin_gwak",
+    "content": "42m",
+    "url": "https://www.threads.net/@martin_gwak/post/DgbAyoDk8WX",
+    "created_at": "2026-12-02 07:05:43"
+  },
+  {
     "platform": "Threads",
     "post_id": "threads_Dga8THuFO4s",
     "author": "lifepartner_heon",
@@ -784,6 +1352,14 @@
     "created_at": "2026-12-01 23:06:26"
   },
   {
+    "platform": "YouTube",
+    "post_id": "youtube_jlCEPo9VlvU",
+    "author": "맛타령",
+    "content": "[제주 신화월드 근처 흑돼지 맛집! 운전 걱정 없이 한잔까지🍻 봉순이네 흑돼지] 제주 신화월드 근처, 흑돼지는 여기로 정착! 제주 여행에서 빠질 수 없는 흑돼지! 이번에는 고기가 나오자마자 기대감이 높아졌던 봉순 ...",
+    "url": "https://www.youtube.com/watch?v=jlCEPo9VlvU",
+    "created_at": "2026-12-01 22:48:19"
+  },
+  {
     "platform": "Threads",
     "post_id": "threads_DgaGtkAmXhw",
     "author": "jeju_maze_park",
@@ -1358,6 +1934,30 @@
     "content": "내일 드디어 제주도를 가!\n근데 .. 계획이 읍어\nㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ헤헤",
     "url": "https://www.threads.net/@__dada__m/post/DgaEj_YkruW",
     "created_at": "2026-12-01 22:19:26"
+  },
+  {
+    "platform": "YouTube",
+    "post_id": "youtube_zkKyxJqx2s8",
+    "author": "QuietTripFilm•조용한 여행",
+    "content": "[바다를 곁에 두고 천천히 – 별도봉 산책길｜제주올레 18코스] 조용히 혼자 떠난 여행 기록입니다. 말없이 바라본 풍경과 걸으며 담은 장면을 남깁니다. 굽이진 길 너머로 또 다른 초록이 이어집니다.",
+    "url": "https://www.youtube.com/watch?v=zkKyxJqx2s8",
+    "created_at": "2026-12-01 22:00:27"
+  },
+  {
+    "platform": "YouTube",
+    "post_id": "youtube_2MHzRFTIZh4",
+    "author": "양전구",
+    "content": "[김포 제주 비행기표가 500원 된 진짜 이유 #shorts #제주도 #항공권] 제주 가는 비행기표가 단돈 500원? 근데 결제하면 2만 9800원. 그래도 항공사가 이렇게까지 던진 진짜 이유. 님은 3만 원이면 제주 ...",
+    "url": "https://www.youtube.com/watch?v=2MHzRFTIZh4",
+    "created_at": "2026-12-01 22:00:14"
+  },
+  {
+    "platform": "YouTube",
+    "post_id": "youtube_3o5GQImKssY",
+    "author": "헬로써니",
+    "content": "[30초, 재주 오늘은 #제주여행]",
+    "url": "https://www.youtube.com/watch?v=3o5GQImKssY",
+    "created_at": "2026-12-01 22:00:13"
   },
   {
     "platform": "Threads",
@@ -6590,6 +7190,14 @@
     "content": "[26년 제주도 여행-!]",
     "url": "https://www.youtube.com/watch?v=S7rojvFA7ds",
     "created_at": "2026-12-01 12:46:24"
+  },
+  {
+    "platform": "Instagram",
+    "post_id": "instagram_DgWwAd3SUkt",
+    "author": "freekey_fox",
+    "content": "귀하게 자란 내가 이런걸 봐도 될까…\n\n(내돈내산/광고아님🙅) 친구랑 제주 성박물관 첫날밤 후기ㅋㅋㅋ \n웃다가 눈물 쏙 빠짐\n\n여긴 진짜 친한 친구랑 가야 인정\n같이 첫날밤 훔쳐보러 가고싶은 찐친한테 공유 ㄱㄱ\n\n📍건강과 성 박물관 (서귀포시 안덕면 일주서로 1611)\n⏰ 09:00 ~ 19:00  \n\n#제주여행 #제주우정여행 #건강과성박물관 #제주가볼만한곳 #제주데이트",
+    "url": "https://www.instagram.com/p/DgWwAd3SUkt/",
+    "created_at": "2026-12-01 12:45:56"
   },
   {
     "platform": "YouTube",
@@ -15390,613 +15998,5 @@
     "content": "[비 오는 날 운동화 사수하는 방법 슈커필 신발방수커버로 뽀송하게 출근하....] 이 포스팅은 네이버 쇼핑 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다. 갑작스러운 빗길 신발 젖음 방지 갑작스럽게 쏟아지는 비 때문에 아끼는 운동화가 젖어버려 하루 종일 찝찝했던 기억이 누구나 한...",
     "url": "https://cafe.naver.com/jungheenesonkalguksu/46836",
     "created_at": "2026-11-30 17:30:22"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_bluegraydnbk8_162412",
-    "author": "코리아클라쓰 멤버",
-    "content": "[충주 힐데스하임 정문 크리스마스 장식 중!!~261130] 충주 힐데스하임 정문 크리스마스 장식 중입니다. 작업량이 많은지 시간이 오래 걸리네요. 오늘 안에 못 끝낼 듯요. 설치 후 철거도 시간 걸리던데 비용이 아깝긴 하겠어요^^",
-    "url": "https://cafe.naver.com/bluegraydnbk8/162412",
-    "created_at": "2026-11-30 17:30:22"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_jpnstory_4458608",
-    "author": "네일동 : 일본여행카페 멤버",
-    "content": "[4월 어머니랑 도쿄가기 좋은곳 어디가 있을까요?] 몇년전 같이 다녀온 제주여행에서 사려니숲길이 너무 좋았다고 아직도 말씀하세요. 어머니 나이대는 이제 60세십니다! 매번 패키지로만 다녀오시다가 자유여행은 10년만이라서요 ㅎㅎ... 도쿄 근방에 어머니와 같이...",
-    "url": "https://cafe.naver.com/jpnstory/4458608",
-    "created_at": "2026-11-30 17:30:22"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_dkgod_9344",
-    "author": "아행: 아이랑 여행 [ 아이와 가볼만한곳 갈만한곳 공유 ] 멤버",
-    "content": "[롯데아트빌라스 제주 DA GROUP B타입 독특한 구조 덕분에 쉬지않고 뛰어노는 ....] 아이들과 꼭꼭숨어라 하기 좋은 집 구조와 넓은 테라스에서 잡기 놀이, 보물찾기, 야외 자쿠지에서 뜨끈한 물놀이까지 정말 열심히 놀다가 왔어요 리조트 안에서 놀고, 먹고, 쉬고 하루종일 리조트안에서 놀 수 있어요",
-    "url": "https://cafe.naver.com/dkgod/9344",
-    "created_at": "2026-11-30 17:30:22"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_busantropicalfishs_636233",
-    "author": "부산열대어 멤버",
-    "content": "[[모두픽] 상해 주가각 5일(노쇼핑/준4성 월드체인호텔) 1월 딱 3일만 449,900원^....] [부산출발] 제주항공 상해 주가각 선착순 특별가 OPEN! 가격은 DOWN! 상품은 UP! ️ [모두픽]... 여행 일정은 UP! ** 선착순 10명 한정 특별가 진행 11번째 예약부터 상품가 10만원 인상 빨리...",
-    "url": "https://cafe.naver.com/busantropicalfishs/636233",
-    "created_at": "2026-11-30 17:30:22"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_dieselmania_47686417",
-    "author": "●디젤매니아● 대한민국 일등 패션 커뮤니티 디매인 DMAIN 멤버",
-    "content": "[제주도 항공권 네이버에서 예약하는게] 가장 저렴한가요?? 오는편이 원하는 시간대가 없어서 가는거 미리 예약하고 오는거 따로 예약하는 방법 괜찮울까요ㅠ 1월 비싸네요",
-    "url": "https://cafe.naver.com/dieselmania/47686417",
-    "created_at": "2026-11-30 17:30:22"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_bluegraydnbk8_162411",
-    "author": "코리아클라쓰 멤버",
-    "content": "[충주역에서 여수] 하루에 한번씩 환승없이 직통으로 운행합니다 돌아올때도요 옆지기가 철도앱을 설치하더만 네비게이션처럼 실행하네요 12월 12일날 1박2일로 itx마음타고 5시간동안 ㅎㄷㄷ 여수다녀올께요",
-    "url": "https://cafe.naver.com/bluegraydnbk8/162411",
-    "created_at": "2026-11-30 17:30:22"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_myguesthouse_1037805",
-    "author": "제주도 게스트하우스 여행자모임 - 니잘못이아니야 멤버",
-    "content": "[퇴사 후] 제주도 한 달 살기 고민중에 있습니다. 겨울이라 많이 어렵긴 할 것 같은데.. 겨울 한 달 살이 어떨까요",
-    "url": "https://cafe.naver.com/myguesthouse/1037805",
-    "created_at": "2026-11-30 17:30:22"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_jejusch_159679",
-    "author": "제주출발해외여행 제주도여행 국내 부산대구청주 [세계의제주] 멤버",
-    "content": "[제주 감귤체험 하는 곳 총정리위치·전화번호·체험비까지 확인해 보세요] 찾는다면 제주송정농원, 귤향기, 귤밭76번지 ✔ 서귀포·남원 쪽 여행과 묶고 싶다면 하례감귤체험농장, 쉼터체험농장, 휴애리, 감귤박물관 방문 전 확인하면 좋은 것 · 입장료와 감귤 수확 체험비가 별도인지...",
-    "url": "https://cafe.naver.com/jejusch/159679",
-    "created_at": "2026-11-30 17:30:22"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_yunguer_356890",
-    "author": "원클릭 세부 보홀 / 헤난/사우스팜예약/발리카삭호핑투어 멤버",
-    "content": "[발리카삭 단독A 확정요청] 기타사항 - 스노클장비 3대 - 오리발 3개 ( 225, 230, 240 ) 공항픽업도 함께 신청합니다( 12/1 인천 출국 > 12/2 00:45am 보홀 도착, 제주항공 7C2125편 ) * 본 게시판은 계약금 또는 입금액 입금후 확정일 때만 기록...",
-    "url": "https://cafe.naver.com/yunguer/356890",
-    "created_at": "2026-11-30 17:30:22"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_bluesale_15520",
-    "author": "블루 special sale 멤버",
-    "content": "[[HG] 마그마 러기드 팬츠 숏기장 -가을, 겨울용- (맨 & 우먼) ★역마진 이벤트....] 장거리 여행에 적합하도록 디자인 된 팬츠이며 추운 겨울철에는 얇은 내의와 함께 착용을... 단,도서산간지역(제주도,오지등)추가비용 발생 배송 기간: 평일 오후2시전까지 주문자에...",
-    "url": "https://cafe.naver.com/bluesale/15520",
-    "created_at": "2026-11-30 17:30:22"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_jungheenesonkalguksu_46835",
-    "author": "정희네 손칼국수 멤버",
-    "content": "[돌덩이처럼 굳은 목과 어깨를 녹여줄 들꽃잠 어깨찜질팩 목 토닥토닥 온열 ....] 이 포스팅은 네이버 쇼핑 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다. 목과 어깨의 뭉친 피로 풀기 하루 종일 컴퓨터 앞에 앉아 모니터를 바라보다 보면 어느새 목과 어깨가 돌덩이처럼 굳어지는 경험을...",
-    "url": "https://cafe.naver.com/jungheenesonkalguksu/46835",
-    "created_at": "2026-11-30 17:30:22"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_imsanbu_80647414",
-    "author": "맘스홀릭 베이비 (370만 엄마들의 임신, 육아 지식in 카페) 멤버",
-    "content": "[국내 여행지 제주도가 좋을까요?] 이제 곧 겨울방학이라 국내 여행 가고 싶은데 다녀오셨던 곳 중 좋았던 곳 추천 부탁드려요 ㅎㅎ",
-    "url": "https://cafe.naver.com/imsanbu/80647414",
-    "created_at": "2026-11-30 17:30:22"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_bluegraydnbk8_162410",
-    "author": "코리아클라쓰 멤버",
-    "content": "[코바늘 미니크리스마트 트리 만들기] 뜨개공방에서 미니트리 만들었어요^^ 전구까지 달아주니까 귀엽습니다ㅋ 요즘 시간이 많으니까 취미생활도 할수있어서 아주 즐겁습니다 크리스마스때까지 테이블에서 반짝반짝 빛나겠지요~ 11월 마지막날 저녁식사...",
-    "url": "https://cafe.naver.com/bluegraydnbk8/162410",
-    "created_at": "2026-11-30 17:30:22"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_myguesthouse_1037804",
-    "author": "제주도 게스트하우스 여행자모임 - 니잘못이아니야 멤버",
-    "content": "[안녕하세요] 잘 부탁드립니다",
-    "url": "https://cafe.naver.com/myguesthouse/1037804",
-    "created_at": "2026-11-30 17:30:22"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_blue88l2x_9278",
-    "author": "캠핑&휴양림 가보자고 멤버",
-    "content": "[❤️ 12월 1일(화) 캠핑장 & 휴양림 예약 정보 ❤️] 거제자연휴양림 <제주> 교래자연휴양림 09시 동두천자연휴양림 6주차 09시 장호비치캠핑장 09시... 2026년의 마지막 달인 12월이 시작되네요. 따뜻한 연말 되시길요 수정할 내용이나 추가할 곳 있으면 댓글로 알려주세요",
-    "url": "https://cafe.naver.com/blue88l2x/9278",
-    "created_at": "2026-11-30 17:30:13"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_jaengid_148128",
-    "author": "열일·셀프인테리어/집수리/공사/시공/업체/자재/견적 정보/추천 멤버",
-    "content": "[광명 소하동 상가 화장실 세면대 동파 수도 해빙 장비로 언수도 녹임] 광명 해빙 동파 누수탐지 상담번호 세면대 밑에 해빙기 두고 관 쪽 손보기 광명 언수도 녹임 문의는 가게 화장실 세면대가 말라 버렸다는 전화로 들어왔어요. 레버를 올려도 꼭지 끝이 마른 채로 있었어요. 광명 소하동 상가...",
-    "url": "https://cafe.naver.com/jaengid/148128",
-    "created_at": "2026-11-30 17:30:13"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_audiodudu_876254",
-    "author": "두근두근 오디오 멤버",
-    "content": "[AES 2026 오디오쇼 마음에 들었던 부스들 남겨봅니다...^^/ (장문주의)] 하이엔드 소리를 떠오르면 정석적으로 생각할만한 소리였던 것 같습니다. 오렌더 제품들도 디자인이 참... 저역도 안울리는거 없이 잘 들리고 중고음도 깔만한 곳이 없더라구요. 특색이 많이 없으면서도 좋은 소리를...",
-    "url": "https://cafe.naver.com/audiodudu/876254",
-    "created_at": "2026-11-30 17:30:13"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_pinkwy993_982",
-    "author": "안녕 노원 맘카페 멤버",
-    "content": "[남해 설리스카이워크 여행 가볼만한곳] 바다 위를 걷는 듯한 아찔한 경험을 선사하는 남해 설리스카이워크는 투명한 유리 바닥과 함께 국내 최초로 도입된 스카이워크 그네가 명물인 곳이었어요. 끝부분이 유리로 된 전망대 끝에 서면 발아래로 푸른 남해 바다와...",
-    "url": "https://cafe.naver.com/pinkwy993/982",
-    "created_at": "2026-11-30 17:30:13"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_6655happyclub_3395928",
-    "author": "우마동- 강아지무료분양,고양이분양,애완동물,고슴도치,도마뱀 멤버",
-    "content": "[가정같은 환경에서 건강하게 지내는 아가들 분양비용은 낮지만 신중하게 ....] 있을만한 사이즈로 만들어, 가끔 같이 출근하는 8kg인 저의 반려견도 푹 쉴수있는 큰 공간을 제작하였습니다. -아이들의 성향을 맞춰 소심반/활발반 을 나눠 놀이방에서 배변 놀이 훈련 / 노즈워크 놀이 를 하며 즐겁게...",
-    "url": "https://cafe.naver.com/6655happyclub/3395928",
-    "created_at": "2026-11-30 17:30:13"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_fox5282_5018958",
-    "author": "A+여우야공식카페 헬스·뷰티·의료l성형·시술·피부·질환병원 멤버",
-    "content": "[[2026년 10월][소음순수술][2개월차][대구] 이제야 제대로 후기 남겨봐요~] 감수할만한 수술이었던 것 같아요 수술비가 적은 돈도 아니고 괜히 건드렸다가 후회할까봐 몇달을 고민했었는데 저는 병원 선택부터 결과까지 전체적으로 만족스러워요ㅎㅎ 올해 한 소비중에 제일 고민 많이 했던...",
-    "url": "https://cafe.naver.com/fox5282/5018958",
-    "created_at": "2026-11-30 17:30:13"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_wphonew_610924",
-    "author": "겟잇뷰티♡스타일 화장품메이크업/스트릿패션/유행코디/다이어트 멤버",
-    "content": "[대구고양이 털 손질 순서와 맡길 범위는 어떻게 준비할지 살펴볼 분양샵] 어떤 기관에서 언제 건강검진을 했고 무슨 항목을 확인했는지, 접종 이름과 시행일은 서류에서 볼 수... 집에 온 뒤엔 오랫동안 안아서 전부 빗으려고 하기보다 어떤 쪽으로 손을 옮길 때 편해 보이는지부터 볼 것 같아요....",
-    "url": "https://cafe.naver.com/wphonew/610924",
-    "created_at": "2026-11-30 17:30:13"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_pgtvbutusi_3743",
-    "author": "퇴근 후 반자동 경매ㅣ평공쌤 멤버",
-    "content": "[26.11.29 평공쌤과 함께하는 고양,파주 임장수업 후기] 위치별로 금액대는 다르지만 입찰해볼만한 지역들이었으므로 지도검색으로 나오는 매물들과 친해져봐야겠습니다. 저녁식사를 위해 도착한 파주 운정역주변은 분위기가 확 다른 번화가였습니다. 이름만 귀에익은 운정.......",
-    "url": "https://cafe.naver.com/pgtvbutusi/3743",
-    "created_at": "2026-11-30 17:30:13"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_localtriptalk_3625",
-    "author": "[국내여행톡] 숙박, 맛집, 축제, 관광지, 캠핑, 가볼만한곳 멤버",
-    "content": "[출석체크!!~] 출석체크!!~",
-    "url": "https://cafe.naver.com/localtriptalk/3625",
-    "created_at": "2026-11-30 17:30:13"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_nakmin733212_13714",
-    "author": "장달수의 한국학카페 멤버",
-    "content": "[[『경계시화(庚溪詩話)』 권하(卷下) — 송 진암초 찬]] 그 〈영부평〉 시에 말하기를: 「작은 보조개 푸른빛 떠서 물결 둑을 치고, 둑 가 풀빛 더욱 어울리네. 한차례... 그러나 그 사람이 불우하게 죽으니 다른 시문도 취할 만한 것이 있으리로나 또한 많이 보이지 않으니 아깝다!...",
-    "url": "https://cafe.naver.com/nakmin733212/13714",
-    "created_at": "2026-11-30 17:30:13"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_feko_11369706",
-    "author": "『여우야』뷰티카페 (성형수술/화장품/성형후기/이벤트/체험단) 멤버",
-    "content": "[내시경이마거상 효과 어떤가요?] 한결 편해보이더라라고요 저처럼 이마로 눈뜨는 습관있고 눈꺼풀처짐까지 고민인 경우에도 효과를 기대할 수 있을까요?? 이마거상 상담받을때 꼭 확인해야 할 부분이나 함께 비교해 볼 만한 병원이 있다면 추천부탁드려요!",
-    "url": "https://cafe.naver.com/feko/11369706",
-    "created_at": "2026-11-30 17:30:13"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_momsolleh_934290",
-    "author": "체크인유럽#유럽여행,스위스,스페인,이탈리아,프랑스,영국,터키 멤버",
-    "content": "[이탈리아 1월 신혼여행 일정(유럽처음)조언해주세요.] 2주차 (화-수-목) 1월 스위스 여행 갈만한곳 추천부탁드립니다 (너무 촉박하다면 이탈리아 하루를 줄이거나, 토요일날 출국 예정입니다) 3. 또 일정에서 꼭 안가봐도 되는곳, 꼭 가봐야하는곳 알려주시면 감사하겠습니다....",
-    "url": "https://cafe.naver.com/momsolleh/934290",
-    "created_at": "2026-11-30 17:30:13"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_bluegrayi0fhn_790",
-    "author": "목포 장거리 택시 멤버",
-    "content": "[충남 공주까지] ^^ 목적지 '충남 공주 신풍면' 주변 가볼 만한 명소 이번에 도착한 공주시 신풍면 일대는 천년의 역사와 수려한 자연경관을 품은 명소들이 가까이 자리해 있어, 여행이나 나들이로도 많이 찾으시는 곳입니다. 마곡사...",
-    "url": "https://cafe.naver.com/bluegrayi0fhn/790",
-    "created_at": "2026-11-30 17:30:13"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_worrytodream_1116443",
-    "author": "뷰티매니아 - 피부 미용 시술 성형 우리 동네 최저가 이벤트 멤버",
-    "content": "[손발 사마귀제거 할 때, HPV 특성을 고려해야 될까요?] 하나씩 살펴보니 일상에서 신경 써볼 만한 부분이 많죠. 제거하고 나서도 관리가 필요하대요. 사마귀를 제거하면 관리가 끝나는 줄 알기 쉬운데 피부가 회복되는 과정도 살펴봐야 하더라고요. 치료 부위에 딱지가...",
-    "url": "https://cafe.naver.com/worrytodream/1116443",
-    "created_at": "2026-11-30 17:30:13"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_nakmin733212_13713",
-    "author": "장달수의 한국학카페 멤버",
-    "content": "[[『경계시화(庚溪詩話)』 1 — 송 진암초 찬]] [『경계시화(庚溪詩話)』 — 송 진암초 찬] 서문(題解) 【현토】 宋陳巖肖撰하니라。巖肖는, 字는 子象이니, 金華人이라。父德固가, 死靖康之難하니라。紹興八年에, 以任子로 中詞科하야, 仕至兵部侍郎하니라。此編이...",
-    "url": "https://cafe.naver.com/nakmin733212/13713",
-    "created_at": "2026-11-30 17:30:13"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_fncad_497432",
-    "author": "죽본맘 (No.1 대구 달서구 맘카페 - 육아,교육,지역소식,대구맘) 멤버",
-    "content": "[오옷 꽤 괜찮은 반찬가게 발견] 맨날 반찬집 배회하다가 가격도 맛도 사먹을만한곳을 찾았어융 가격이 3천원 4천원대 통도 작은통 아니고용 저 깻순조림이랑 우엉조림 나물 다 괜찮더라구용 짜거나 자극적인곳 늠 시른데 안그래서 좋음 in 동서시장...",
-    "url": "https://cafe.naver.com/fncad/497432",
-    "created_at": "2026-11-30 17:30:13"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_hsanfgh99_316",
-    "author": "성남 맘카페 _ 맛집 육아 놀거리 커뮤니티 멤버",
-    "content": "[거제 근포땅굴 여행 가볼만한곳] 일제강점기 포진지 용도로 뚫었던 동굴이 이제는 거제 최고의 인생샷 명소로 거듭난 근포땅굴은 독특한 구도의 사진을 남길 수 있는 곳이었어요. 어두운 동굴 안에서 밝은 바깥쪽 바다를 향해 서면 인물이 실루엣으로...",
-    "url": "https://cafe.naver.com/hsanfgh99/316",
-    "created_at": "2026-11-30 17:30:13"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_2008bunsamo_2638662",
-    "author": "분따 - 분당.판교 따라잡기 멤버",
-    "content": "[율동공원을 향해 뛰셨나요?] 늘 1층에서, 반려견과 함께일 때는 투고로 기본아메리카노와 브루잉커피를 한 잔씩 마시는 데요, 산미 좋아하신다면 정말 대,만,족 할 만한 곳입니다. 그리고 뛰어왔다는 앱화면 보여주시면 할인도 받을 수 있답니다....",
-    "url": "https://cafe.naver.com/2008bunsamo/2638662",
-    "created_at": "2026-11-30 17:30:13"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_wphonew_610902",
-    "author": "겟잇뷰티♡스타일 화장품메이크업/스트릿패션/유행코디/다이어트 멤버",
-    "content": "[포항강아지 놀잇감 소재와 보관 위치 준비를 알아볼 분양샵] 포항 쪽 검색으로 볼 수 있는 글이지만 사진 자료의 업체는 포항 지점이 아닌 테디럽 대구점이에요. 대구 달성군 다사읍 주소를 아래에 같이 적었어요. 업체명: 테디럽 대구점 주소: 대구 달성군 다사읍 대실역남로4길 30-21",
-    "url": "https://cafe.naver.com/wphonew/610902",
-    "created_at": "2026-11-30 17:30:13"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_huybhy67_328",
-    "author": "울산 맘카페 _ 맛집 여행 가볼만한곳 커뮤니티 멤버",
-    "content": "[세발나물무침 황금 레시피 만드는 법] 세발나물은 갯벌에서 자라 자체적으로 짭조름한 간을 머금고 있으므로 소금이나 간장을 평소보다 절반 이하로 줄여야 짜지 않습니다. 깨끗이 씻어 물기를 뺀 세발나물은 데치지 않고 생으로 무쳐야 오독오독한 식감을...",
-    "url": "https://cafe.naver.com/huybhy67/328",
-    "created_at": "2026-11-30 17:30:13"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_worrytodream_1116399",
-    "author": "뷰티매니아 - 피부 미용 시술 성형 우리 동네 최저가 이벤트 멤버",
-    "content": "[다낭 짝퉁샵 방문 전 알아둘 쇼핑 정보 한시장부터 맛집 마사지까지] 다낭 짝퉁샵 관련 후기를 찾아보면 A급, S급, 미러급이라는 표현도 종종 볼 수 있는데요. 이러한 표현은 판매자가 임의로 사용하는 상품 분류일 뿐 공식적인 품질 인증이나 정품 여부를 보장하는 기준은 아니에요. 특히 다낭...",
-    "url": "https://cafe.naver.com/worrytodream/1116399",
-    "created_at": "2026-11-30 17:30:13"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_taiwantour_1161722",
-    "author": "즐거운 대만여행~♬ 멤버",
-    "content": "[가오슝 치진섬 공사하나요? / 치진섬 내 식당] 치진섬 공사한다고 글을 봐서, 아직 공사중인가요? 그리고 치진섬 내에 점심 먹을만한 식당이 있는지 궁금합니다~ * 기후활해산이 가장 유명한거같던데, 위생 등 후기도 궁금해요! 감사합니다~~",
-    "url": "https://cafe.naver.com/taiwantour/1161722",
-    "created_at": "2026-11-30 17:30:13"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_huybhy67_327",
-    "author": "울산 맘카페 _ 맛집 여행 가볼만한곳 커뮤니티 멤버",
-    "content": "[합천 해인사 여행 가볼만한곳] 가야산 깊은 품속에 자리한 합천 해인사는 유네스코 세계문화유산인 팔만대장경을 품고 있는 천년 고찰이었어요. 일주문에서 해인사로 향하는 홍류동 계곡길은 물소리와 울창한 소나무 숲이 어우러져 걷는 것만으로도 큰...",
-    "url": "https://cafe.naver.com/huybhy67/327",
-    "created_at": "2026-11-30 17:30:13"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_lpphoto_222636",
-    "author": "일산피플│일산맛집,일산카페,일산모임,파주맛집,일산가볼만한곳 멤버",
-    "content": "[현관문에 붙이는 단열매트? 요거 해보신분 있으세요?] 저희집 중문을 안했는데 생각보다 우풍이 좀 심해서 뭘 할까 생각하다가 단열매트 있길래 궁금한데 뭔 후기가 없어서.. 애매하네요 지금이라도 중문을 설치하는게 나을지 고민되네요 ❤️ 일산카페...",
-    "url": "https://cafe.naver.com/lpphoto/222636",
-    "created_at": "2026-11-30 17:30:13"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_purplemam_2054942",
-    "author": "퍼플맘의 스마트육아 멤버",
-    "content": "[동춘서커스] 대부도 왔다가 근처에 동춘서커스가 있다길래 찾아가봤어요 밖에서 보는거랑은 다르게 들어가보니깐 극장처럼 엄청 큰거있죠? 한번쯤볼만한데 제주도에서 본 서커스가 더 나은것 같은ㅎㅎ 가까운곳에 있으니 한번쯤은 도전?",
-    "url": "https://cafe.naver.com/purplemam/2054942",
-    "created_at": "2026-11-30 17:30:13"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_verahavi_1078641",
-    "author": "기아자동차 공식 모하비 / 더 마스터 네이버 대표카페- 클럽하비 멤버",
-    "content": "[강릉맛집 소나무 아래 감자전과 칼옹심이] 살펴볼 만한 곳으로 감자적본부가 눈에 들어왔어요. 소나무 사이에 가게가 있어서 식사하러 가는 길에도 주변에 눈이 한 번 더 갈 것 같아요.... 실내도 넉넉한 편이라 가족끼리 오면 안쪽 자리를 고려해 볼 만해요. 메뉴...",
-    "url": "https://cafe.naver.com/verahavi/1078641",
-    "created_at": "2026-11-30 17:30:13"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_yuibhhj888_305",
-    "author": "경남 맘카페 _ 맛집 여행 가볼만한곳 커뮤니티 멤버",
-    "content": "[돌나물무침 황금 레시피 만드는 법] 돌나물은 잎이 연하고 수분이 많아서 손으로 주무르면 풋내가 나고 잎이 다 짓물러집니다. 흐르는 물에 살살 흔들어 씻은 뒤 채반에 받쳐 물기를 완전히 털어내어 준비했어요. 돌나물은 절대 손으로 무치지 않고 그릇에...",
-    "url": "https://cafe.naver.com/yuibhhj888/305",
-    "created_at": "2026-11-30 17:30:13"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_veronica001_149914",
-    "author": "경기광주사람들 : 경기도광주 맘카페 맛집 가볼만한곳 플리마켓 멤버",
-    "content": "[11월도 안녕~~주책같은 나의오늘] 오늘도김밥에서 육개장먹었는데 맛있어요ㅡ 이집모든메뉴가 다맛있는듯요 자주시켜먹는 태전동 파란만잔 카페인데 이집 커피도 빵종류 다너무맛있어요 맛난점심 먹고~~~ 일하는와중에 거래처명ㅡ네드짐 통화하며...",
-    "url": "https://cafe.naver.com/veronica001/149914",
-    "created_at": "2026-11-30 17:30:13"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_worrytodream_1116378",
-    "author": "뷰티매니아 - 피부 미용 시술 성형 우리 동네 최저가 이벤트 멤버",
-    "content": "[광화문 회사 동료가 추천한 경복궁 맛집] 광화문 회사 동료가 추천해 준 곳이라 퇴근하고 바로 다녀와 봤어요. 직장인이라면 매일 하는 고민 중 하나가 결국 오늘은 뭐 먹지 아닌가요. 저도 늘 점심과 저녁 메뉴를 고르는 분이라 이런 추천이면 더 귀가...",
-    "url": "https://cafe.naver.com/worrytodream/1116378",
-    "created_at": "2026-11-30 17:30:13"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_okinawago_618312",
-    "author": "오키나와 달인 카페 멤버",
-    "content": "[여권 띄어쓰기 문제] 일본 올 때는 문제가 없었는데 갈 때 문제가 되냐 했더니 직원도 모른다고 하네요 저가 항공사의 시스템문제로 보입니다 2년 전 제주항공은 문제가 없었습니다 관공서에서 처음 만들 때 이름을 붙여 쓰게 하면 좋을 것 같아요",
-    "url": "https://cafe.naver.com/okinawago/618312",
-    "created_at": "2026-11-30 17:30:13"
-  },
-  {
-    "platform": "Threads",
-    "post_id": "threads_DgW-CQjEkiH",
-    "author": "myson0182",
-    "content": "렌트 없이 배낭 메고 뚜벅이 여행\n음식도 숙박도 함께한 이들도 모두 좋았던\n똘똘이 동생님들이 있어 든든 합니다 ^^",
-    "url": "https://www.threads.net/@myson0182/post/DgW-CQjEkiH",
-    "created_at": "2026-11-30 17:24:40"
-  },
-  {
-    "platform": "Threads",
-    "post_id": "threads_DgW90ZTmT6X",
-    "author": "gowangil9",
-    "content": "🤩 산방산 곁, 하늘이 물드는 시간\n#한라산 #제주여행 #제주노을 #산방산 #제주바다",
-    "url": "https://www.threads.net/@gowangil9/post/DgW90ZTmT6X",
-    "created_at": "2026-11-30 17:22:47"
-  },
-  {
-    "platform": "Threads",
-    "post_id": "threads_DgW9n7fD97e",
-    "author": "mytasteearth",
-    "content": "운영하는 매장에 손님이 아무도 안온적 있어..?\n사실 난 몇 번 있는데 그때마다 정말 맴찢..ㅠ 날이 좋아도 안좋아도 다 내탓이오🥲",
-    "url": "https://www.threads.net/@mytasteearth/post/DgW9n7fD97e",
-    "created_at": "2026-11-30 17:21:05"
-  },
-  {
-    "platform": "Threads",
-    "post_id": "threads_DgW8XrpmGhn",
-    "author": "taesop_kang",
-    "content": "제주도는 스타벅스도 뷰가 남다르군..\n조금 전에 올랐던 성산일출봉.\n저길 어떻게  갔다왔지 싶네..^^;",
-    "url": "https://www.threads.net/@taesop_kang/post/DgW8XrpmGhn",
-    "created_at": "2026-11-30 17:10:07"
-  },
-  {
-    "platform": "Threads",
-    "post_id": "threads_DgW7R0po18h",
-    "author": "kokumong.na",
-    "content": "제주도 여행 가는 스친들 여기 진짜 꼭 가봐.\n소스까지 박박 긁어 먹고 오게 될걸? 🤍",
-    "url": "https://www.threads.net/@kokumong.na/post/DgW7R0po18h",
-    "created_at": "2026-11-30 17:00:35"
-  },
-  {
-    "platform": "Instagram",
-    "post_id": "instagram_DgW59cJzTe7",
-    "author": "bongbong403",
-    "content": "제주 여행 필수코스 휴애리\n동백꽃과 유채꽃을 동시에 볼수 있었어요.\n감귤 체험도 좋았구요.\n앞으로 동백꽃과 유채꽃이 더 만개될 것 같아. 기대가 되는 곳이었어요.\n#제주동배꽃 #제주유채꽃 #제주휴애리 #제주가볼만한곳  #제주여행",
-    "url": "https://www.instagram.com/p/DgW59cJzTe7/",
-    "created_at": "2026-11-30 16:52:23"
-  },
-  {
-    "platform": "Threads",
-    "post_id": "threads_DgW6T7oAWuv",
-    "author": "inliverslr",
-    "content": "수영장에서 초중급반 모아서 \n회식한다는데\n같이 밥은 먹고 싶은데 \n친해지면 수영 배울 때 \n껄끄러워질 것 같기도 하고",
-    "url": "https://www.threads.net/@inliverslr/post/DgW6T7oAWuv",
-    "created_at": "2026-11-30 16:52:08"
-  },
-  {
-    "platform": "Threads",
-    "post_id": "threads_DgW6LH5kzsS",
-    "author": "platypus.1661919",
-    "content": "제주도 겨울방학 특집, 3박 4일 초특가 여행이야. 가격은 149,000원부터 시작하고, 추억은 무한대! 카멜리아힐, 한라산, 감귤따기 같은 명소들 다 가볼 수 있어. 스친, 이런 기회 놓치면 후회할걸?",
-    "url": "https://www.threads.net/@platypus.1661919/post/DgW6LH5kzsS",
-    "created_at": "2026-11-30 16:51:07"
-  },
-  {
-    "platform": "Threads",
-    "post_id": "threads_DgW5_AqgdHO",
-    "author": "bbang_j1807",
-    "content": "#제주도여행 #제주먹방여행 #제주음식 #여행일기 #제주도",
-    "url": "https://www.threads.net/@bbang_j1807/post/DgW5_AqgdHO",
-    "created_at": "2026-11-30 16:49:17"
-  },
-  {
-    "platform": "Threads",
-    "post_id": "threads_DgW4YIMmS4b",
-    "author": "araya.him",
-    "content": "혼자 여행 가본사람??\n한번쯤 가보고 싶은데 막상 가려니까 망설여지네",
-    "url": "https://www.threads.net/@araya.him/post/DgW4YIMmS4b",
-    "created_at": "2026-11-30 16:35:14"
-  },
-  {
-    "platform": "Threads",
-    "post_id": "threads_DgW4BN7Ix3I",
-    "author": "bobaessam_jeju",
-    "content": "스레드#제주맛집#",
-    "url": "https://www.threads.net/@bobaessam_jeju/post/DgW4BN7Ix3I",
-    "created_at": "2026-11-30 16:32:07"
-  },
-  {
-    "platform": "Instagram",
-    "post_id": "instagram_DgW3wEJk-9W",
-    "author": "mydaylog_ny",
-    "content": "제주여행 DAY2 ☕️\n\n커피도 디저트도 맛낫던 고도 ☕️🍰\n\n엄청 큰 선물가게 🎁\n\n🤔\n\n귤하르방 🍊\n\n예쁘고 귀여운 소품이 가득한 섬조각 🐶🐱🍊\n\n로나랑 커플하려고 산 귤미피 🍊🐰\n\n귤 물고 잇는 냥이 멍뭉이 뱁새 🍊🐱🐶🐥",
-    "url": "https://www.instagram.com/p/DgW3wEJk-9W/",
-    "created_at": "2026-11-30 16:29:45"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_myguesthouse_1037800",
-    "author": "제주도 게스트하우스 여행자모임 - 니잘못이아니야 멤버",
-    "content": "[12월 4일 동행] 여행계획 (ex - 한라산등반, 올레길탐방, 맛집같이가요, 오름갔다가 카페 등등 자유롭게) 3. 일시/장소 4. 모집인원 5. 연락방법 채팅 6. 특이사항 * 동행후기 게시판에 즐거웠던 동행후기를 공유해주세요!",
-    "url": "https://cafe.naver.com/myguesthouse/1037800",
-    "created_at": "2026-11-30 16:24:54"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_seogwipoguesthouse2_680010",
-    "author": "✅️제한라 제주도 한달살기 제주 보름살이 숙소 비용 탁송 여행 멤버",
-    "content": "[3인가족 제주도 10일살기 숙소 구합니다] 안녕하세요 3인 가족 제주 10일살기 숙소 알아봅니다 막상 찾으려니 너무 어렵네요... 딸아이가 곧 대학 입학... 산책하기 좋은 돌담집이나 바다 가까운 깔끔한 제주 10일살기 숙소면 좋겠습니다 추천 부탁드립니다~~",
-    "url": "https://cafe.naver.com/seogwipoguesthouse2/680010",
-    "created_at": "2026-11-30 16:24:54"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_pusanmom_4293217",
-    "author": "★☆부경맘(부산맘/경남맘)☆★ 멤버",
-    "content": "[연차 얼른 다 써야 겠습니다] 이제 얼마 안남았는데 연차 4일정도 남아 있어서 얼른 다 써야겠습니다 ㅠ 안쓰면 주는것도 없거든요.. 눈치보이지만 그래도 묶어서 쓰고 제주도나 다녀올까 고민되네요 근데 벌써 연말이네요 ..시간이 ;;;너무 빠릅니다 ㅠ",
-    "url": "https://cafe.naver.com/pusanmom/4293217",
-    "created_at": "2026-11-30 16:24:54"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_jejuwhere_603",
-    "author": "제주어때-제주도 여행 맛집 카페 숙소 정보 멤버",
-    "content": "[애들 재우고 한밤중에 찾던 반찬통이 텅 빈 이유] 아니 진짜 이거 다들 공감하시죠? 퇴근하고 와서 저녁 후다닥 차리고 애들이랑 먹는데, 제가 제일 좋아하는 반찬은 꼭 티 안 나게 조금 남겨놔요. 왜냐? 애들 재우고 혼자 고요하게 TV 보면서 야식처럼 먹으려고요. 저만 그런...",
-    "url": "https://cafe.naver.com/jejuwhere/603",
-    "created_at": "2026-11-30 16:24:54"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_minecraftpe_4025707",
-    "author": "푸꾸옥 고스트 - 베트남푸꾸옥 자유여행,호텔리조트,항공권,맛집 멤버",
-    "content": "[썬푸꾸옥 귀국편 기내식(푸꾸옥->인천)] 그래도 감사히 먹고 정리하고 창밖을 보니 (저는 A열이었어요~) 보이시나요~~ 제주도 한라산의 백록담입니다 너무나 럭키비키 모두 행복한 여행되시길, 되셨길 바랍니다 다음은 북부의 래디슨블루 디럭스룸으로 돌아올께요",
-    "url": "https://cafe.naver.com/minecraftpe/4025707",
-    "created_at": "2026-11-30 16:24:54"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_sejongst_4352",
-    "author": "세종특별자치시교육청 교육기자단 멤버",
-    "content": "[평생교육원에서 만난 '안도 다다오' - 최송화 학부모기자] 제주에서 만나는 안도 다다오 우리나라 제주에서도 안도 다다오의 건축을 만날 수 있다. 본태박물관은... 제주도에 간다면 꼭 안도 다다오가 설계한 이 두 곳을 중심으로 여행하고 싶다. 오래오래 바라보고 가슴속에 담아...",
-    "url": "https://cafe.naver.com/sejongst/4352",
-    "created_at": "2026-11-30 16:24:54"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_jejudohdskps_18413",
-    "author": "제주도한달살기숙소정보무료홍보 멤버",
-    "content": "[올레오름한라산 제주도한달살기숙소책방] 예산옹기기#제주도독립서점#북스페이스곰곰#카페동경앤책방... 삼춘책방#제주풀무질#제주살롱#시인의집#아무튼책방#한뼘책방#책가방... 푸근한곰아저씨#여행가게#북타임#취향의섬북앤띵즈#부키나스트북스#어떤바람...",
-    "url": "https://cafe.naver.com/jejudohdskps/18413",
-    "created_at": "2026-11-30 16:24:54"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_jejutip_2684971",
-    "author": "[느영나영] 제주도여행 대표카페 제주맛집 렌터카 숙소 여행지도 멤버",
-    "content": "[하....제주날씨....진짜...] 여기날씨 흐리다고 나오는데 반은 맑고 반은 흐려요. 하늘이 반은 흐린구름. 반은 맑은 구름 이랍니다....---;;;; 오늘 날씨도 실시간 계속 바꼈어요 제주 날씨는 정말 ㅈㄹ맞으니 날씨 안좋다는 예보. 너무 상심하지마세요^^",
-    "url": "https://cafe.naver.com/jejutip/2684971",
-    "created_at": "2026-11-30 16:24:54"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_myguesthouse_1037799",
-    "author": "제주도 게스트하우스 여행자모임 - 니잘못이아니야 멤버",
-    "content": "[오늘 11.30 저녁식사 동행] 여행계획 (ex - 한라산등반, 올레길탐방, 맛집같이가요, 오름갔다가 카페 등등 자유롭게) 늦은 여름휴가 3. 일시/장소 11.30 오늘 저녁식사 / 시내(신라스테이 인근) 4. 모집인원 1-3명 5. 연락방법 카톡 아이디:bit012 6....",
-    "url": "https://cafe.naver.com/myguesthouse/1037799",
-    "created_at": "2026-11-30 16:24:54"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_hallasanguesthouse_44929",
-    "author": "제주도 이야기 - 제주생활/제주여행/제주정보/제주맛집 소통공간 멤버",
-    "content": "[벌써 내일이면 12월이네요] 시간이 어쩜 이렇게 빠른지 ㅠㅠ",
-    "url": "https://cafe.naver.com/hallasanguesthouse/44929",
-    "created_at": "2026-11-30 16:24:54"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_joonggonara_1138930626",
-    "author": "중고나라 멤버",
-    "content": "[제주 신화월드 숙박권(신화관 1박)] 상품 정보 더보기 〉 상품 정보 제주 신화월드 숙박권(신화관 1박) 100,000원 시세조회 결제 혜택 N KB국민카드 12개월 5.5% 특별 할부 수수료 결제 혜택 받기 〉 상품 상태 중고, 구성품 전체 거래 방법 택배거래 거래...",
-    "url": "https://cafe.naver.com/joonggonara/1138930626",
-    "created_at": "2026-11-30 16:24:45"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_jungheenesonkalguksu_46821",
-    "author": "정희네 손칼국수 멤버",
-    "content": "[아침을 바꾸는 고소한 선택 매일두유 99 9 서리태 24팩 새벽배송으로 만나는 ....] 이 포스팅은 네이버 쇼핑 커넥트 활동의 일환으로, 판매 발생 시 수수료를 제공받습니다. 바쁜 아침 건강한 한 끼 아침마다 바쁜 일상을 시작하면서 건강까지 챙기기는 쉽지 않은 일입니다. 혹시 영양 채우기와 간편함을...",
-    "url": "https://cafe.naver.com/jungheenesonkalguksu/46821",
-    "created_at": "2026-11-30 16:24:45"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_jejutip_2684973",
-    "author": "[느영나영] 제주도여행 대표카페 제주맛집 렌터카 숙소 여행지도 멤버",
-    "content": "[제주 바다는 눈으로 보면 아름다운데, 사진은 왜 밋밋할까요?] 제주에서 사진을 찍고 있는 제주다이어리입니다. 제주 여행을 하다 보면 누구나 한 번쯤 이런 경험이 있을 겁니다. 푸른 바다와 하얀 파도, 멀리 보이는 수평선까지 너무나 아름다워서 스마트폰을 꺼내 사진을 찍었는데...",
-    "url": "https://cafe.naver.com/jejutip/2684973",
-    "created_at": "2026-11-30 16:24:45"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_bluesale_15519",
-    "author": "블루 special sale 멤버",
-    "content": "[[HG] 얼러트 미드 팬츠 -숏 & 레귤러- (맨 & 우먼) ★역마진 이벤트★] 장거리 여행 등 다양한 아웃도어 활동에 적합하도록 디자인 된 제품입니다. PFAS 무첨가 DWR... 단,도서산간지역(제주도,오지등)추가비용 발생 배송 기간: 평일 오후2시전까지 주문자에 한해서...",
-    "url": "https://cafe.naver.com/bluesale/15519",
-    "created_at": "2026-11-30 16:24:45"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_hyjnavercom_278784",
-    "author": "[멘또] 제주도 한달살기 숙소 비용 제주 보름살기 한달살이 카페 멤버",
-    "content": "[안녕하세요] 제주도 보름살기 계획중입니다.(함덕,12월) 어떻게 구해야힐지 몰라 여러곳 둘러보다가 관심있어서 가입합니다. 열심히 활동할께요",
-    "url": "https://cafe.naver.com/hyjnavercom/278784",
-    "created_at": "2026-11-30 16:24:45"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_suddengongyou_159894",
-    "author": "일년에한도시한달살기(디지털노마드,해외여행,제주도한달살기) 멤버",
-    "content": "[솔직한 심정,,] 부가적인 수입을 내고 싶어 국내장을 시작했지만, 손실을 만회하려고 하루 버티고만있었네요. 예전에는 국내 주식만 투자하면 된다고 생각했습니다. 회사 다니면서 틈틈이 투자하는 입장이다 보니 해외시장까지 살펴볼...",
-    "url": "https://cafe.naver.com/suddengongyou/159894",
-    "created_at": "2026-11-30 16:24:45"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_hyjnavercom_278783",
-    "author": "[멘또] 제주도 한달살기 숙소 비용 제주 보름살기 한달살이 카페 멤버",
-    "content": "[가입인사드립니다!] 제주도 보름살기 알아보는 중입니다! 내년 10월쯤 곧 태어날 아기랑 보름살이를 위해 미리 정보 얻기 위해 가입했어요!",
-    "url": "https://cafe.naver.com/hyjnavercom/278783",
-    "created_at": "2026-11-30 16:24:45"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_bluegraydnbk8_162407",
-    "author": "코리아클라쓰 멤버",
-    "content": "[2026 영암천하장사씨름대축제 실시간!!] 위더스제약 2026 영암천하장사씨름대축제는 2026년 11월 30일(월)부터 12월 6일(일)까지 7일간 전남 영암실내체육관에서 열리는 씨름 대회입니다. 충주 출신 선수도 있다고 합니다. 내일...",
-    "url": "https://cafe.naver.com/bluegraydnbk8/162407",
-    "created_at": "2026-11-30 16:24:45"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_jejudohdskps_18414",
-    "author": "제주도한달살기숙소정보무료홍보 멤버",
-    "content": "[희나리 제주도한달살기숙소 노래방] 제주도여행 #제주도펜션#제주도여행동영상 #제주스냅투어 제주도한달살기숙소 제주도한달살기... 제주한달살기비용 제주도한달살기독채 제주살이 제주한달살기숙소 아이와제주여행 호텔 제주도한달살기비용...",
-    "url": "https://cafe.naver.com/jejudohdskps/18414",
-    "created_at": "2026-11-30 16:24:45"
-  },
-  {
-    "platform": "Naver Cafe",
-    "post_id": "naver_cafe_zzop_4365970",
-    "author": "나트랑 도깨비 - 베트남 나트랑 자유여행,무이네,달랏,맛집,호텔 멤버",
-    "content": "[패스트트랙 신청합니다] 3일 ✏️항공편명 : 제주 항공 7C2303 ✏️깜란 공항 항공편 도착 날짜 : 2026년 12월 4일 ✏️깜란... 예) 비엣젯-VJ875, 제주항공-7C2903, 대한항공-KE457 등 ────────── 2️⃣ 나트랑 출국 한국...",
-    "url": "https://cafe.naver.com/zzop/4365970",
-    "created_at": "2026-11-30 16:24:45"
   }
 ]
